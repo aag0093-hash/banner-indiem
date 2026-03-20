@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banner In Diem</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f0f0f0;
+      font-family: Georgia, serif;
+    }
+
+    .banner {
+      width: 280px;
+      background: #1a1a2e;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid #c9a84c;
+    }
+
+    /* Cabecera */
+    .header {
+      background: #0f0f1a;
+      padding: 14px 16px;
+      border-bottom: 2px solid #c9a84c;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-texto {
+      animation: subbaja 2s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    .logo-in {
+      font-size: 22px;
+      font-style: italic;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo-diem {
+      font-size: 22px;
+      font-style: italic;
+      color: #c9a84c;
+      font-weight: bold;
+      animation: brillo 2s ease-in-out infinite;
+    }
+
+    .logo-sub {
+      font-size: 9px;
+      color: #aaa;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    @keyframes subbaja {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes brillo {
+      0%, 100% { text-shadow: 0 0 5px #c9a84c; }
+      50% { text-shadow: 0 0 20px #c9a84c, 0 0 40px #c9a84c; }
+    }
+
+    /* Título principal */
+    .titulo {
+      padding: 14px 16px 8px;
+      border-bottom: 1px solid #2a2a40;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+    }
+
+    .titulo h2 {
+      font-size: 22px;
+      color: #c9a84c;
+      letter-spacing: 1px;
+      animation: subbaja 2s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    .titulo p {
+      color: #ccc;
+      font-size: 11px;
+      margin-top: 5px;
+      line-height: 1.4;
+      font-style: italic;
+    }
+
+    /* Servicios */
+    .servicios {
+      padding: 12px 16px;
+      border-bottom: 1px solid #2a2a40;
+    }
+
+    .servicios p {
+      color: #aaa;
+      font-size: 10px;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .servicio-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .servicio-item::before {
+      content: '▪';
+      color: #c9a84c;
+      font-size: 10px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    .servicio-item span {
+      color: #ccc;
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    .mas {
+      color: #c9a84c;
+      font-size: 10px;
+      margin-top: 6px;
+      font-style: italic;
+    }
+
+    /* Contacto */
+    .contacto {
+      padding: 10px 16px;
+      border-bottom: 1px solid #2a2a40;
+    }
+
+    .contacto-item {
+      color: #aaa;
+      font-size: 10px;
+      margin-bottom: 4px;
+      display: flex;
+      gap: 6px;
+    }
+
+    .contacto-item span {
+      color: #c9a84c;
+      font-weight: bold;
+      min-width: 55px;
+    }
+
+    /* Botón */
+    .boton-wrap {
+      padding: 14px 16px;
+      text-align: center;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+    }
+
+    .boton {
+      display: block;
+      background: #c9a84c;
+      color: #0f0f1a;
+      font-weight: bold;
+      font-size: 12px;
+      padding: 11px;
+      border-radius: 4px;
+      text-decoration: none;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-family: Georgia, serif;
+      animation: subbaja 2s ease-in-out infinite;
+    }
+
+    .boton:hover {
+      background: #e8c060;
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(201,168,76,0.5);
+    }
+
+    .boton:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+
+    <div class="header">
+      <div class="logo-texto">
+        <div><span class="logo-in">in </span><span class="logo-diem">diem</span></div>
+        <div class="logo-sub">Abogados</div>
+      </div>
+    </div>
+
+    <div class="titulo">
+      <h2>EXPERIENCIA+</h2>
+      <p>Abogados con máxima experiencia. Tu mejor equipo de abogados.</p>
+    </div>
+
+    <div class="servicios">
+      <p>Nuestros servicios:</p>
+      <div class="servicio-item"><span>Prevención Blanqueo de Capitales</span></div>
+      <div class="servicio-item"><span>Penal: Estafas Web. Estafas Cripto</span></div>
+      <div class="servicio-item"><span>Contratos Públicos</span></div>
+      <div class="servicio-item"><span>Penal: Corporate Compliance</span></div>
+      <div class="servicio-item"><span>Criptomonedas. Bitcoin</span></div>
+      <div class="mas">Y MUCHO MÁS</div>
+    </div>
+
+    <div class="boton-wrap">
+      <a class="boton" href="https://www.in-diem.com/" target="_blank">
+         VISITA NUESTRA WEB
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
